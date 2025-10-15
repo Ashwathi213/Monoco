@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Dashboard Layout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="panel left-panel">
+        <div class="panel-content card">
+          <h2>Data Entry Form</h2>
+          <div id="form-container" class="form-grid">
+            <!-- Form fields will be injected here by TypeScript -->
+          </div>
+        </div>
+      </div>
+      <div class="resizer" data-direction="vertical">
+        <div class="resizer-handle"></div>
+      </div>
+      <div class="panel right-panel">
+        <div class="panel-content card">
+          <h2>Image Viewer</h2>
+          <div class="image-viewer-container">
+            <div class="main-image-wrapper">
+              <img
+                id="main-image"
+                src="https://picsum.photos/seed/1/800/600"
+                alt="Main view"
+              />
+              <button id="main-prev" class="nav-arrow main-nav left" aria-label="Previous Image">
+                <span class="material-symbols-outlined"> chevron_left </span>
+              </button>
+              <button id="main-next" class="nav-arrow main-nav right" aria-label="Next Image">
+                <span class="material-symbols-outlined"> chevron_right </span>
+              </button>
+              <div class="zoom-controls">
+                <button id="zoom-out" class="zoom-btn" aria-label="Zoom Out">
+                  <span class="material-symbols-outlined">remove</span>
+                </button>
+                <span id="zoom-level">100%</span>
+                <button id="zoom-in" class="zoom-btn" aria-label="Zoom In">
+                  <span class="material-symbols-outlined">add</span>
+                </button>
+              </div>
+            </div>
+            <div class="thumbnail-scroller">
+               <button id="thumb-prev" class="nav-arrow thumb-nav left" aria-label="Scroll Thumbnails Left">
+                <span class="material-symbols-outlined"> chevron_left </span>
+              </button>
+              <div id="thumbnail-container">
+                <!-- Thumbnails will be injected here by TypeScript -->
+              </div>
+               <button id="thumb-next" class="nav-arrow thumb-nav right" aria-label="Scroll Thumbnails Right">
+                <span class="material-symbols-outlined"> chevron_right </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="index.tsx"></script>
+  </body>
+</html>
